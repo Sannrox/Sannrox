@@ -16,7 +16,9 @@ observable, and useful.
 ## Start Here
 
 - 🧠 **[sekai-chisei](https://github.com/Sannrox/sekai-chisei)** — a local-first Rust control plane for policy-governed AI-assisted software delivery
+- ⛩️ **[shikigami](https://github.com/Sannrox/shikigami)** — an open-source, local-first headless agent harness for autonomous work in local, CI, and governed environments
 - 🚀 **[tenkai](https://github.com/Sannrox/tenkai)** — a local-first, constraint-based delivery control plane backed by sekai-chisei
+- 🛠️ **[aldunis-code](https://github.com/Sannrox/aldunis-code)** — a local-first workbench for repositories, worktrees, agent conversations, approvals, and diffs
 - 🏯 **[bugyo](https://github.com/Sannrox/bugyo)** — a desktop command center for orchestrating parallel AI coding sessions with isolated worktrees and human-in-the-loop review
 - 🔔 **[hibiki](https://github.com/Sannrox/hibiki)** — an approval-gated workflow that turns real engineering work into evidence-backed posts and governed learning
 
